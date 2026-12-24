@@ -16,8 +16,8 @@
   "dependencies": {
     "@lottiefiles/react-lottie-player": "^3.6.0",
     "dayjs": "^1.11.8",
-    "firebase": "13.1.0",
-    "gsap": "^3.12.2",
+    "firebase": "13.5.1",
+    "gsap": "^3.15.1",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -28,13 +28,13 @@
   "packageManager": "npm@11.20.0",
   "devDependencies": {
     "@next/bundle-analyzer": "16.5.3",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "10.17.0",
     "eslint-config-next": "16.5.3",
     "semver": "^7.8.6",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "overrides": {
     "@grpc/grpc-js": "^1.13.7",

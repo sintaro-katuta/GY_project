@@ -31,7 +31,7 @@ npm run build --prefix public
 
 静的サイトのCSS生成先は `public/.build/css/index.css`。既存 `public/css/index.css` にはSassに未反映の手修正があるため、差分を確認して反映する。`npm run watch --prefix public` はSass監視のみで、最終prefix処理はbuildで行う。
 
-監査はネットワーク取得失敗時も失敗する。修正版未公開の開発依存bracesのみ、2026-11-22までの期限付き例外がある（[Issue #2](https://github.com/sintaro-katuta/GY_project/issues/2)）。本番依存の監査には例外を設けない。
+監査はネットワーク取得失敗時も失敗する。2026-12-24 時点で有効な例外はない。開発依存の braces に対する [GHSA-vfj7-8cjw-p6xm](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm) は撤回され、期限切れの例外を削除した。再度検出された場合も監査は失敗する。
 
 [対応資料](docs/delivery/security-20261022/requirements.md)に調査範囲、検証、更新・切り戻し手順を記載する。旧環境設定とFirebase本番ルールの確認は[Issue #3](https://github.com/sintaro-katuta/GY_project/issues/3)で追跡する。
 

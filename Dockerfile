@@ -7,4 +7,4 @@ COPY ./src/package.json ./src/package-lock.json ./
 RUN npm ci
 
 EXPOSE 3000
-CMD ["npm", "run", "dev"]
+CMD ["npm", "run", "dev:container"]

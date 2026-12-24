@@ -118,6 +118,7 @@
     {
       "package": "braces",
       "ghsa": "GHSA-vfj7-8cjw-p6xm",
+      "withdrawn": true,
       "range": "<= 3.0.3",
       "severity": "high",
       "url": "https://github.com/advisories/GHSA-vfj7-8cjw-p6xm"

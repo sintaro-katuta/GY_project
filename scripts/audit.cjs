@@ -3,8 +3,8 @@ const { readFileSync } = require('node:fs');
 const path = require('node:path');
 const exceptions = require('../security/exceptions.json');
 
-function allowed(name, ghsa, nodes, lock, now = new Date()) {
-  return exceptions.some(exception =>
+function allowed(name, ghsa, nodes, lock, now = new Date(), policy = exceptions) {
+  return policy.some(exception =>
     exception.package === name && exception.ghsa === ghsa && exception.devOnly &&
     now < new Date(`${exception.expires}T00:00:00Z`) && nodes.length > 0 &&
     nodes.every(node => lock.packages[node]?.dev === true &&
